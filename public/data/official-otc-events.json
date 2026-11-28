@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-28T12:45:34.263Z",
+  "fetchedAt": "2026-11-28T20:46:14.082Z",
   "items": [
     {
       "id": "finra-338987",
@@ -1454,6 +1454,21 @@
       "chinaConnection": ""
     },
     {
+      "id": "sec-000121390026124191",
+      "cik": "1846235",
+      "ticker": "IMAQW",
+      "title": "International Media Acquisition Corp.",
+      "published": "2026-11-25T00:00:00Z",
+      "link": "https://www.sec.gov/Archives/edgar/data/1846235/000121390026124191/0001213900-26-124191-index.htm",
+      "source": "SEC EDGAR",
+      "form": "DEF 14A",
+      "category": "Registration & financing",
+      "industry": "Official SEC filing",
+      "companyIntro": "Filed: 2026-11-25 AccNo: 0001213900-26-124191 Size: 891 KB",
+      "eventCue": "",
+      "chinaConnection": ""
+    },
+    {
       "id": "sec-000149315226054308",
       "cik": "1963088",
       "ticker": "ATCHW",
@@ -2058,8 +2073,8 @@
     }
   ],
   "coverage": {
-    "total": 113,
-    "registration": 0,
+    "total": 114,
+    "registration": 1,
     "financial": 10,
     "material": 41
   },
