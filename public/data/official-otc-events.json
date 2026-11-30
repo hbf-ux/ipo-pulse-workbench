@@ -1,6 +1,90 @@
 {
-  "fetchedAt": "2026-11-30T00:49:38.648Z",
+  "fetchedAt": "2026-11-30T09:31:43.012Z",
   "items": [
+    {
+      "id": "finra-339001",
+      "cik": "",
+      "ticker": "PSRU",
+      "title": "VALIANT EAGLE INC Common Stock",
+      "published": "2026-11-30T00:00:00.0Z",
+      "link": "https://otce.finra.org/otce/dailyList",
+      "source": "FINRA OTC Daily List",
+      "form": "FINRA Daily List",
+      "category": "Market action",
+      "industry": "OTC market action",
+      "companyIntro": "Symbol Change · Ticker PSRUD → PSRU",
+      "detail": "Symbol Change",
+      "marketAction": {
+        "action": "Symbol Change",
+        "oldSymbol": "PSRUD",
+        "newSymbol": "PSRU",
+        "reverseSplitRate": "",
+        "forwardSplitRate": ""
+      }
+    },
+    {
+      "id": "finra-339002",
+      "cik": "",
+      "ticker": "INNI",
+      "title": "Innovaro Inc Common Stock",
+      "published": "2026-11-30T00:00:00.0Z",
+      "link": "https://otce.finra.org/otce/dailyList",
+      "source": "FINRA OTC Daily List",
+      "form": "FINRA Daily List",
+      "category": "Market action",
+      "industry": "OTC market action",
+      "companyIntro": "Symbol Change · Ticker INNID → INNI",
+      "detail": "Symbol Change",
+      "marketAction": {
+        "action": "Symbol Change",
+        "oldSymbol": "INNID",
+        "newSymbol": "INNI",
+        "reverseSplitRate": "",
+        "forwardSplitRate": ""
+      }
+    },
+    {
+      "id": "finra-339003",
+      "cik": "",
+      "ticker": "TUXS",
+      "title": "Tuxis Corporation Common Stock",
+      "published": "2026-11-30T00:00:00.0Z",
+      "link": "https://otce.finra.org/otce/dailyList",
+      "source": "FINRA OTC Daily List",
+      "form": "FINRA Daily List",
+      "category": "Market action",
+      "industry": "OTC market action",
+      "companyIntro": "Symbol Change · Ticker TUXSD → TUXS",
+      "detail": "Symbol Change",
+      "marketAction": {
+        "action": "Symbol Change",
+        "oldSymbol": "TUXSD",
+        "newSymbol": "TUXS",
+        "reverseSplitRate": "",
+        "forwardSplitRate": ""
+      }
+    },
+    {
+      "id": "finra-338988",
+      "cik": "",
+      "ticker": "JWLLF",
+      "title": "Jamieson Wellness Inc COM (Canada)",
+      "published": "2026-11-30T00:00:00.0Z",
+      "link": "https://otce.finra.org/otce/dailyList",
+      "source": "FINRA OTC Daily List",
+      "form": "FINRA Daily List",
+      "category": "Market action",
+      "industry": "OTC market action",
+      "companyIntro": "Acquisition/Merger/Amalgamation · Ticker JWLLF → —",
+      "detail": "Acquisition/Merger/Amalgamation",
+      "marketAction": {
+        "action": "Acquisition/Merger/Amalgamation",
+        "oldSymbol": "JWLLF",
+        "newSymbol": "",
+        "reverseSplitRate": "",
+        "forwardSplitRate": ""
+      }
+    },
     {
       "id": "finra-338987",
       "cik": "",
@@ -2073,7 +2157,7 @@
     }
   ],
   "coverage": {
-    "total": 114,
+    "total": 118,
     "registration": 1,
     "financial": 10,
     "material": 41
