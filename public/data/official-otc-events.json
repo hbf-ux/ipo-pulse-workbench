@@ -1,6 +1,27 @@
 {
-  "fetchedAt": "2026-12-07T01:26:50.640Z",
+  "fetchedAt": "2026-12-07T10:25:04.462Z",
   "items": [
+    {
+      "id": "finra-339519",
+      "cik": "",
+      "ticker": "HESAY",
+      "title": "Hermes Intl S A Unsponsored ADR (France)",
+      "published": "2026-12-07T00:00:00.0Z",
+      "link": "https://otce.finra.org/otce/dailyList",
+      "source": "FINRA OTC Daily List",
+      "form": "FINRA Daily List",
+      "category": "Market action",
+      "industry": "OTC market action",
+      "companyIntro": "Forward Split · Ticker HESAY → HESAY · Forward split 5:1",
+      "detail": "Forward Split",
+      "marketAction": {
+        "action": "Forward Split",
+        "oldSymbol": "HESAY",
+        "newSymbol": "HESAY",
+        "reverseSplitRate": "",
+        "forwardSplitRate": "5:1"
+      }
+    },
     {
       "id": "finra-339542",
       "cik": "",
@@ -3039,7 +3060,7 @@
     }
   ],
   "coverage": {
-    "total": 156,
+    "total": 157,
     "registration": 1,
     "financial": 4,
     "material": 34
